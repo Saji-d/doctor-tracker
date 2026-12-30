@@ -1,4 +1,4 @@
-# Local assignment materials only — not part of the submitted deliverable.
+# Local working materials only.
 # Root README.md IS tracked (GitHub renders it as the repo landing page,
 # which is exactly where a monorepo's overview belongs).
 # backend/ and frontend/ each have their own .gitignore for their own build
